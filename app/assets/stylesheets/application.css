@@ -30,7 +30,7 @@ table {
     width: 30%; /* Ancho para las claves */
   }
 
-  /* Estilos específicos para la columna de valores (amarillo claro) */
+
   td {
     background-color: #f7e69f; /* Amarillo claro/crema */
     text-align: left;
